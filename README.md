@@ -17,7 +17,7 @@ Ils apprendront à :
 - Zoghlami Dhouha
 
 ## Thème choisi
-Analyse des températures quotidiennes.
+Analyse des températures quotidiennes et étude des variations.
 
 ## Licence
 Ce projet est distribué sous la licence MIT.
