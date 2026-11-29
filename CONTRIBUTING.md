@@ -33,3 +33,5 @@ Ce document explique comment contribuer au projet d'analyse des températures qu
 ## Collaboration
 
 Les contributions sont organisées avec des branches et des Pull Requests afin de faciliter la vérification et l'intégration des modifications.
+
+- Vérifier la signature GPG des commits.
