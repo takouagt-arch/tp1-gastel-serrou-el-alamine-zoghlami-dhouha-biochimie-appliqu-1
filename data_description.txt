@@ -1,0 +1,8 @@
+Description des données
+
+Le fichier data.csv contient les températures quotidiennes enregistrées pendant sept jours.
+
+- Jour : numéro du jour.
+- Temperature : valeur de la température en degrés Celsius (°C).
+
+Ces données permettent de calculer la moyenne des températures avec Python et Pandas.
