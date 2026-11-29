@@ -12,11 +12,38 @@ Ils apprendront à :
 - Mettre en place un workflow collaboratif (issues, branches, commits, pull requests).
 - Documenter un projet scientifique selon les principes de l’Open Science.
 
-## Membres du groupe
-- Gastel Serrou-El-Alamine
-- Zoghlami Dhouha
+## Membres du groupe et rôles
+
+- **Gastel Serrou-El-Alamine :** Gestion du dépôt GitHub, création des branches, commits, pull requests, résolution des conflits, documentation et analyse des données.
+- **Zoghlami Dhouha :** Participation à la préparation des données et à la vérification des résultats.
 
 ## Thème choisi
 Analyse des températures quotidiennes et étude de leurs variations en laboratoire.
+## Méthodologie
+
+Les données utilisées représentent les températures quotidiennes pendant sept jours. Elles sont enregistrées dans un fichier CSV, puis analysées avec un programme Python utilisant la bibliothèque Pandas.
+
+## Installation et exécution
+
+Installer la bibliothèque Pandas :
+
+`python -m pip install pandas`
+
+Exécuter le programme :
+
+`python scripts/analyse.py`
+
+## Structure du projet
+
+- `data/` : contient les données.
+- `scripts/` : contient le programme Python.
+- `results/` : destiné aux résultats de l'analyse.
+- `README.md` : présente le projet.
+
+## Ressources
+
+- Git : gestion des versions.
+- GitHub : collaboration et partage du projet.
+- Python et Pandas : analyse des données.
 ## Licence
 Ce projet est distribué sous la licence MIT.
